@@ -41,12 +41,12 @@ pipeline {
         }
     }
 
-    post {
-        success {
-            archiveArtifacts artifacts: 'dist/**/*', fingerprint: true
-        }
-        always {
-            cleanWs()
-        }
-    }
+    // post {
+    //     success {
+    //         archiveArtifacts artifacts: 'dist/**/*', fingerprint: true
+    //     }
+    //     always {
+    //         cleanWs()
+    //     }
+    // }
 }
