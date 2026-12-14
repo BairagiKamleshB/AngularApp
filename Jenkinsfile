@@ -47,7 +47,7 @@ pipeline {
                         if exist "C:\\inetpub\\wwwroot\\angularapp" rmdir /q /s "C:\\inetpub\\wwwroot\\angularapp"
                         mkdir "C:\\inetpub\\wwwroot\\angularapp"
                     '''
-                bat "C:\\Windows\\System32\\xcopy.exe /E /Y /I dist\\**\\*\\ C:\\inetpub\\wwwroot\\angularapp\\"
+                bat "C:\\Windows\\System32\\xcopy.exe /E /Y /I dist\\**\\**\\ C:\\inetpub\\wwwroot\\angularapp\\"
             }
         }
 
