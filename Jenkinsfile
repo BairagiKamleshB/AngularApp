@@ -1,7 +1,7 @@
 pipeline {
     agent any 
     tools {
-        nodejs 'NodeJS'
+        nodejs 'NodeJs'
     }
 
     environment {
@@ -41,12 +41,12 @@ pipeline {
         }
     }
 
-    post {
-        success {
-            archiveArtifacts artifacts: 'dist/**/*', fingerprint: true
-        }
-        always {
-            cleanWs()
-        }
-    }
+    // post {
+    //     success {
+    //         archiveArtifacts artifacts: 'dist/**/*', fingerprint: true
+    //     }
+    //     always {
+    //         cleanWs()
+    //     }
+    // }
 }
